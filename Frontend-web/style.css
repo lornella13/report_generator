@@ -1,0 +1,26 @@
+ h1{color:aqua}
+    h2{color:maroon}
+    h1,
+    h2{font-size: 20px;color:maroon;}
+    h3{color: maroon;}
+    #header_one {
+        color: maroon;
+    /*make sure both h1 and h2 have the same font size*/
+
+    }
+    .h2 {
+          color:maroon;
+    }
+    .container_a{
+background-color: cyan;
+border: 2px;
+height: 200px;
+width: 300px;
+
+
+
+
+
+
+
+    }
