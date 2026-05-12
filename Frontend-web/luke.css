@@ -1,0 +1,144 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.parent{
+  max-width: 350px;
+  width: 30%;
+  height: 500px;
+  background-color:#005F6A;
+  border-radius: 25px;  
+  padding: 20px;
+}
+
+#displaybar{
+  margin-left: 10px;
+  width: 85%;
+  height: 50px;
+  background-color: #9FBFC2;
+  border: none;
+  border-radius: 10px;
+  margin-bottom:20px;
+  text-align: right;
+  padding: 0 15px;
+  font-size:24px;
+  box-shadow: inset 4px 4px 8px #145346, inset -4px -4px 8px #ffffff;
+}
+
+.buttons > .row1 > input{
+  font-size: 2rem;
+  margin: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+.buttons > .row2 > input{
+  font-size: 2rem;
+  margin: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+
+.buttons > .row3 > input{
+  font-size: 2rem;
+  margin: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+
+.buttons > .row4 > input{
+  font-size: 1.5rem;
+  margin: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+}
+
+
+ .equal > input{
+  font-size: 2rem;
+  margin: 20px;
+  width: 90%;
+  height: 40px;
+  border-radius: 12px;
+}
+
+
+
+
+/*
+.row1{
+ border-radius: 12%; 
+  border: none;
+  font-size: 18px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  justify-content: center;
+  gap: 12px;
+  box-shadow: 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  
+}
+.row2{
+     border-radius: 12%; 
+  border: none;
+  font-size: 24px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  justify-content: center;
+  gap: 12px;
+   box-shadow: 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  button:hover{
+    background-color: #e8e8e8;
+  }
+  button:active{
+    box-shadow: inset 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  }
+  grid-column: span 4;
+  transform: scale(0.98);
+}
+.row3{
+     border-radius:12%; 
+  border: none;
+  font-size: 24px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  justify-content: center;
+  gap: 12px;
+   box-shadow: 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.row4{
+     border-radius: 12%; 
+  border: none;
+  font-size: 24px;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  justify-content: center;
+  gap: 12px;
+   box-shadow: 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.equal{
+   box-sizing: border-box;
+   display: grid;
+  width: 180px;
+   box-shadow: 4px 4px 8px #d1d1d1, -4px -4px 8px #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+

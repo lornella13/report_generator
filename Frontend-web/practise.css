@@ -1,0 +1,55 @@
+.life{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+
+}
+.leilla{
+    height: 20px;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    justify-content: space-between;
+    background-color:grey;
+
+
+}
+.life > div{
+    flex-grow: 1;
+}
+.body{
+    display: flex;
+    flex-direction: row;
+}
+.columna{
+    background-color: deeppink;
+ height: 100vh;
+    width: 30vh;
+    padding: 10px;
+    display: flex;
+    align-items: left;
+}
+.columnb{
+    background-color: peru;
+      height: 100vh;
+    width: 100vh;
+    padding: 10px;
+    display: flex;
+    align-items:left;
+}
+
+.columnc{
+   background-color:  cadetblue;
+    height: 100vh;
+    width: 50vh;
+    padding: 10px;  
+    display: flex;
+    align-items: left;
+}
+.zaza{
+
+}
+    
+    
+    

@@ -11,16 +11,44 @@
     .h2 {
           color:maroon;
     }
-    .container_a{
-background-color: cyan;
-border: 2px;
-height: 200px;
-width: 300px;
+    .container1{
 
-
-
-
-
-
+background-color:firebrick;
+flex-direction: column;
+gap: 10px;
+padding: 10px;
+display: flex;
+height: 50%;
+width: 50%;
+    }
+    .container2,  .container3 {
+        background-color: deeppink;
+       height: 20cm;
+    }
+    .container2{
+        display: flex;
+        padding: 10px;
+        gap: 10px;
 
     }
+    
+    .container4,.container5, .container6{
+
+    background-image: url(Rwanda.jpeg);
+    flex-grow: 1;
+    
+    
+    }
+    .container3{
+        display: flex;
+        padding: 10px;
+        gap: 10px;
+    }
+    .container7, .container8, .container9 {
+background-color:darkkhaki;
+flex-grow: 1;
+    }
+
+
+
+    

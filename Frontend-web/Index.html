@@ -1,91 +1,64 @@
-<html>
+
+    <!DOCTYPE html>
+    <html lang="en">
     <head>
-        <link rel="stylesheet" href="style.css"/>
-    <title> <b>From Dreams Into Reality.</b></title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="luke.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calculator</title>
     </head>
-    
     <body>
-        <h1 id="header_one"><b>PATRIOTIC CITIZEN</b></h1>
-        <h1>First lady</h1>
-        <h2><b> Women Power</b></h2>
-<img src="leilla.jpg" alt="Woman with power" width="280" height="300"> 
-            <p style="font-size: times new roman;">Women like madam,Keza leilla , A Rwandan woman in her early 20's made an impact in the Tech society and they improved many gender issues mostly in politics and technology industries. </p>
-    <p style="font-size: times new roman;">let us stand up we girls to fight for our way up from this comfort zone that we were put into before we even knew.</p>
-    <h3 > Rwanda</h3><p style="font-size:times new roman;">Rwanda is the best country ever.<br> Let us we women develop it and put to work our precious .<br> I know my mama will be proud of me.<br> and the lord my God will be praised</p>
-    <h2 class="h2">A ma mere</h2>
-    <p style="font-size:times new roman;">
-<span style="color: darkolivegreen;font-size: times new roman;">Femme</span> noire, femme africaine,<br>
-Ô toi ma mère, je pense à toi…<br>The integration of women into the technology sector is not merely a matter of workplace diversity or social equity; <br>>
-1. Driving Innovation Through Cognitive Diversity<br>
-Innovation thrives on the friction of different perspectives. <br>In a tech society, product development often suffers from "homogenization bias" when designed by a demographic vacuum.<br> Historically, tech products—from voice recognition software that fails to pick up higher pitches to health-tracking apps that initially "forgot" to include menstruation tracking—have reflected the blind spots of their creators.<br>
-Women bring unique lived experiences and problem-<br>solving approaches that lead to more holistic products.<br> Research consistently shows that gender-diverse teams are more creative and better at "blue sky" thinking because they challenge the status quo rather than relying on established groupthink.<br>
-2. Economic Growth and the Global Talent Gap<br>
-The global tech industry is currently facing a massive talent shortage.<br> Leaving half of the population out of the high-growth technological workforce is an economic inefficiency that no nation can afford.<br>
-Closing the gender gap in tech would lead to a massive surge in global GDP.<br> When women participate in the digital economy, they drive consumption, start businesses, and contribute to higher tax bases.<br> In a tech-centric society, those who command the code command the capital;<br
-> by ensuring women are at the forefront of tech, we ensure that economic power is distributed more equitably across society.<br>
-<br>
-3. Mitigating Algorithmic Bias<br>
-As we move toward a society governed by Artificial Intelligence (AI), the importance of women in tech becomes a matter of ethical urgency. <br>AI models are trained on historical data, which often contains deep-seated human biases. <br>If the engineers building, testing, and auditing these models are all from similar backgrounds, these biases are baked into the software.<br>
-Women in data science and AI development act as a critical line of defense against "coded prejudice."<br> They are often the first to identify how algorithms might disproportionately affect women or marginalized groups in areas like hiring software, credit scoring, or facial recognition.<br> A tech society without female oversight risks automating and scaling sexism on a global level.M<br>
-4. Creating Better User Experiences (UX)<br>
-<br>
-Statistically, women are the primary influencers of household spending and are heavy users of digital communication and social media platforms.<br> It is logical that those who use and manage technology should also be the ones building it.<br>
-When women occupy roles in UX design and product management, they ensure that technology is intuitive and accessible for a broader range of people. <br>.They shift the focus from "tech for tech’s sake" to human-centric design, prioritizing safety, privacy, and community—features that are often overlooked in male-dominated development cycles.<br>
-<br>
-5. Role Models and the Pipeline Effect<br>
-The presence of women in leadership roles within tech society creates a powerful feedback loop.<br> The "You can't be what you can't see" phenomenon is real. When young girls see women like Ada Lovelace (the first programmer), keza leilla, or modern leaders like Sheryl Sandberg and Safra Catz,<br> the tech industry stops feeling like a "boys' club" and starts feeling like a viable career path.<br>
-By establishing women as key pillars of the tech community, we ensure that the next generation of female engineers, mathematicians, and designers feels welcome.<br> This stabilizes the pipeline, ensuring that the industry’s future is built on a foundation of diverse talent rather than a shrinking pool of the same perspectives.<br>
-<br>
-6. Social Impact and Ethical Tech<br>
-Many studies suggest that female leaders in tech are more likely to prioritize social impact and corporate social responsibility (CSR). <br>In a society where tech companies hold more power than some governments, this ethical leaning is vital. <br>Women-led tech ventures often focus on "FemTech" (health tech for women), education, <br>and sustainable development—sectors that utilize technology to solve some of the world's most pressing human problems rather than just maximizing ad clicks.<br>
-Conclusion<br>
-The importance of women in tech society is not a "women’s issue"—it is a societal imperative. <br>Technology is the most powerful tool humanity has ever created to shape its destiny.<br> If that tool is wielded by only one half of the population, the resulting future will be lopsided and incomplete.<br> By fostering an environment where women lead, innovate, and code, we ensure that the digital age is inclusive, economically robust, and truly representative of the humanity it serves.<br>
+      <div class="parent">
+            <input type="text" id="displaybar" readonly>
+        <div class="buttons">
+            <div class="row1">
+            <input type="button" value="1" onclick +="addToDisplay('1')">
+            <input type="button" value="2" onclick +="addToDisplay('2')"
+    
+              <input type="button" value="+" onclick +="addToDisplay('+')">
+            </div>
+ 
+            <div class="row2">
+            <input type="button" value="4" onclick +="addToDisplay('4')">
+            <input type="button" value="5" onclick +="addToDisplay('5')">
+            <input type="button" value="6" onclick +="addToDisplay('6')">
+            <input type="button" value="-" onclick +="addToDisplay('-')">
 
-<br>
-<br>
+            </div>
 
- <div class="container_a">
-    <div class="container_b"> 
-        <div class="container_d"></div>
-        <div class="container_e"></div>
+             <div class="row3">
+             <input type="button" value="7" onclick +="addToDisplay('7')">
+             <input type="button" value="8" onclick +="addToDisplay('8')">
+             <input type="button" value="9" onclick +="addToDisplay('9')">
+             <input type="button" value="*" onclick +="addToDisplay('0')">
+            </div>
+            <div class="row4">
+            <input type="button" value="CE" onclick +="value.display(CE)">
+             <input type="button" value="0" onclick +="value.display(8)">
+             <input type="button" value="." onclick +="value.display(9)">
+             <input type="button" value="/" onclick +="value.display(/)">
+            </div>
         </div>
-    <div class="container_c"></div>
-
- </div>
-
-       
-
-
-Femme noire, femme africaine,<br>
-Ô toi la mère d'afrique,<br>
-Merci, merci pour tout ce que tu fis pour moi,<br>
-Ta enfants si loin, si près de toi.</p>
-<a href="https/google.com">visit google</a>
-
-
-<form>
-
-    <label for="name">Enter your name</label><br>
-    <input type="name" name="name" id="name"><br>
-
-    <label for="email"> email</label><br>
-    <input type="email"name="email" id="email"><br>
-
-    <label for="password">enter your password</label><br>
-    <input type="password" name="password" id="password"><br>
-
-
-    <label for="bio">Bio</label><br>
-    <textarea type="bio" id="bio" name="bio" rows="10"></textarea><br>
-
-    <label for="terms"> I agree with terms and conditons</label>
-    <input type="checkbox" id="terms" name="terms"
-
-    <button type="button">submit</button>
-    <input type="submit"><br>
-
-
-
-
-</form>
-
+        <div class="equal">
+         <input type="button" value="=">
+         </div>
+      </div>
+      <script>
+        const screen=document.getElementById('displaybar');
+        function addToDisplay(input){
+            screen.value += input;
+        }
+        function clearDisplay(){
+            screen.value="";
+        }
+        function calculate(){
+            try{
+                screen.value=eval(screen.value);
+            }
+            catch (error){
+                screen.value="Error";
+            }
+        }
+      </script>  
+    </body>
+    </html>
